@@ -1,0 +1,8 @@
+TestCRUD.class
+com\mycompany\gestionfuncionarios\GestionFuncionarios.class
+dao\FuncionarioDAO.class
+dao\FuncionarioDAOImpl.class
+vista\VentanaFuncionario.class
+modelo\Funcionario.class
+conexion\ConexionBD.class
+conexion\TestConexion.class
